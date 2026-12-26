@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">屏幕遮罩实验</string>
+    <string name="notification_channel_name">屏幕遮罩控制</string>
+    <string name="notification_channel_description">常驻通知，用于开启或关闭全屏遮罩</string>
+    <string name="notification_title_on">屏幕遮罩 · 已开启</string>
+    <string name="notification_title_off">屏幕遮罩 · 已关闭</string>
+    <string name="notification_text_on_auto">遮罩已开启 · 自动滑动运行中</string>
+    <string name="notification_text_on_idle">下拉可暂时让出遮罩，双击黑色区域可关闭</string>
+    <string name="notification_text_off_auto">遮罩已关闭 · 自动滑动运行中</string>
+    <string name="notification_text_off_idle">通知继续保留，可随时开启遮罩或自动滑动</string>
+    <string name="action_show_mask">开启遮罩</string>
+    <string name="action_hide_mask">关闭遮罩</string>
+    <string name="action_start_automation">开始滑动</string>
+    <string name="action_pause_automation">暂停滑动</string>
+    <string name="action_stop_service">停止服务</string>
+    <string name="accessibility_service_label">屏幕遮罩 · 全覆盖实验</string>
+    <string name="accessibility_service_description">用于绘制全屏黑色遮罩、判断通知栏是否展开，以及在开启自动滑动时注入上滑/下滑触摸手势。通知栏检测只读取窗口类型、焦点和可见状态，不读取屏幕文字或通知内容。自动滑动必须由你在主页面或通知栏主动开启。</string>
+</resources>

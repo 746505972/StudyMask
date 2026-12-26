@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug-only scroll probe used to verify injected touch gestures. -->
+        <activity
+            android:name=".SwipeProbeActivity"
+            android:exported="true"
+            android:label="Swipe Probe"
+            android:theme="@style/Theme.StudyMask" />
+    </application>
+</manifest>
+
